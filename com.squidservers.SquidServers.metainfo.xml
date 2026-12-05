@@ -56,6 +56,9 @@
   </provides>
 
   <releases>
+    <release version="0.12.1" date="2026-12-05">
+      <description></description>
+    </release>
     <release version="0.12.1" date="2026-12-04">
       <url type="details">https://github.com/SquidServers/selfhost-app/releases/tag/v0.12.1</url>
       <description>
@@ -87,7 +90,7 @@
       </description>
     </release>
     <release version="0.11.4" date="2026-11-22">
-      <description></description>
+      <description/>
     </release>
     <release version="0.11.3" date="2026-11-19">
       <description/>
