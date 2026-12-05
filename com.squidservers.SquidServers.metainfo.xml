@@ -56,6 +56,36 @@
   </provides>
 
   <releases>
+    <release version="0.12.1" date="2026-12-04">
+      <url type="details">https://github.com/SquidServers/selfhost-app/releases/tag/v0.12.1</url>
+      <description>
+        <p>Stability &amp; Public Server Browser Fixes</p>
+        <ul>
+          <li>Offline &amp; Signed-Out Server Cards: Fixed server cards staying in a loading skeleton state when launching signed out or offline.</li>
+          <li>Multi-Host Linking &amp; Sync: Fixed newly synced local servers being removed during cloud sync cleanup before linking, and fixed retries on transient network errors when linking Multi-Host slots.</li>
+          <li>Public Server Browser: Fixed query timeouts when browsing public servers while signed in, fixed empty Pinned and Friends filters returning all public servers, and hardened search filtering.</li>
+          <li>Modpack &amp; Server Pack Selection: Fixed .zip server packs being rejected during selection, fixed .mrpack validation on filenames containing .. and unreadable files, and fixed NeoForge server packs being detected as Forge.</li>
+          <li>Java Player Data Removal: Fixed online Java servers skipping in-game whitelist, op, and ban cleanup when deleting a player's data.</li>
+          <li>Error Reporting: Improved error messages across cloud, friends, and public server actions so backend errors display readable details.</li>
+          <li>Tooltip Contrast: Fixed unreadable tooltip text on transparent, biome, and Catppuccin themes.</li>
+          <li>Ocean Themes: Added Glow Squiddy to Ocean themes.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.12.0" date="2026-12-03">
+      <url type="details">https://github.com/SquidServers/selfhost-app/releases/tag/v0.12.0</url>
+      <description>
+        <p>Spigot &amp; Purpur Support, Server Tuning, Spiget Plugins &amp; Themes</p>
+        <ul>
+          <li>Spigot &amp; Purpur Server Support: Added Spigot and Purpur as server types across the setup wizard, dashboard, tunnels, world paths, and Multi-Host sync.</li>
+          <li>Spiget Plugin Source: Added Spiget (SpigotMC) plugin search and installation for Spigot servers, with Bukkit/Spigot filtering on Modrinth.</li>
+          <li>Server Tuning Editor: Added a tuning settings section for Spigot, Paper, and Purpur configuration files.</li>
+          <li>Themes &amp; Custom Backgrounds: Added Pale Garden, Valentine, Cherry, Ocean, and biome background themes, seasonal floating overlays, custom background wallpaper transparency, and an F5 theme cycling shortcut.</li>
+          <li>World Import &amp; Clear Caches: Added modloader/build selection and a Geyser cross-play toggle during world import, plus a clear caches button in application settings.</li>
+          <li>Log Insights, Loading State &amp; Fixes: Added Paper update insight silencing until the next build, server card loading skeletons, public server name validation, Java security advisory improvements, Playit agent v2.1.0 update, and Multi-Host cloud link fixes.</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.11.4" date="2026-11-22">
       <description></description>
     </release>
@@ -160,4 +190,3 @@
     <content_attribute id="money-purchasing">intense</content_attribute>
   </content_rating>
 </component>
-
