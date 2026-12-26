@@ -22,6 +22,8 @@ finish-args:
   - --filesystem=xdg-download
   - --filesystem=/media:ro
   - --filesystem=/run/media:ro
+  # Secret Service (GNOME Keyring / KWallet) so saved sign-ins are encrypted with a key the system keeps
+  - --talk-name=org.freedesktop.secrets
 
 modules:
   - name: unappimage
