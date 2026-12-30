@@ -56,16 +56,16 @@ modules:
       - type: file
         dest-filename: squidservers.AppImage
         only-arches: [x86_64]
-        url: https://cdn.squidservers.com/squidservers-0.12.3-x86_64.AppImage
-        sha256: a72d16858f66378deb1cc989d2cfaad3ab7f7f8dacd0b5e3de0367a845e62261
+        url: https://cdn.squidservers.com/squidservers-0.13.0-x86_64.AppImage
+        sha256: 8218be6b9e9ddf7f8997dd112f84d82402bde34d7e36ed7d5fdde28433c3eaad
         x-checker-data:
           type: electron-updater
           url: https://cdn.squidservers.com/latest-linux.yml
       - type: file
         dest-filename: squidservers.AppImage
         only-arches: [aarch64]
-        url: https://cdn.squidservers.com/squidservers-0.12.3-arm64.AppImage
-        sha256: a2999645ebe134ac50084a1edb896d45b8024f368a14bae7ac3f42504d52dbf7
+        url: https://cdn.squidservers.com/squidservers-0.13.0-arm64.AppImage
+        sha256: ae83fbc7edac0d95bb74ec831b16b60743380255875678bb75dca8113acca936
         x-checker-data:
           type: electron-updater
           url: https://cdn.squidservers.com/latest-linux-arm64.yml
